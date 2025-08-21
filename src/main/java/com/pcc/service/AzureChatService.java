@@ -19,6 +19,8 @@ public class AzureChatService {
     private final ChatClient chatClient;
     private final CalculatorTools calculatorTools;
     private final ChatLogService chatLogService;
+    private final VectorStoreService vectorStoreService;
+
     
     @Value("${spring.ai.azure.openai.chat.options.model:gpt-4.1}")
     private String modelName;
@@ -38,6 +40,7 @@ public class AzureChatService {
             ChatResponse chatResponse = chatClient.prompt()
                 .system(PromptConstants.CHAT_SYSTEM_PROMPT)
                 .user(userMessage)
+                .advisors(vectorStoreService.getVectorStore())
                 .tools(calculatorTools)
                 .call()
                 .chatResponse();

@@ -1,0 +1,511 @@
+/* RAG Page Styles */
+.rag-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.rag-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.page-title {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.page-subtitle {
+    font-size: 1.2rem;
+    color: #64748b;
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+/* Upload Section */
+.upload-section {
+    margin-bottom: 48px;
+}
+
+.upload-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e6e9ef;
+    text-align: center;
+}
+
+.upload-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+}
+
+.upload-card h2 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.upload-card p {
+    color: #64748b;
+    margin-bottom: 32px;
+    line-height: 1.5;
+}
+
+/* Upload Area */
+.upload-area {
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+    padding: 48px 24px;
+    margin-bottom: 24px;
+    background: #f8fafc;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.upload-area:hover {
+    border-color: #4a90e2;
+    background: #f0f9ff;
+}
+
+.upload-area.dragover {
+    border-color: #4a90e2;
+    background: #dbeafe;
+    transform: scale(1.02);
+}
+
+.upload-symbol {
+    font-size: 32px;
+    margin-bottom: 16px;
+}
+
+.upload-content p {
+    font-size: 18px;
+    color: #475569;
+    margin-bottom: 8px;
+}
+
+.upload-content span {
+    color: #94a3b8;
+    font-size: 14px;
+    margin: 16px 0;
+    display: block;
+}
+
+.browse-button {
+    background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.browse-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(74, 144, 226, 0.3);
+}
+
+/* File Requirements */
+.file-requirements {
+    text-align: left;
+    background: #f1f5f9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 24px;
+}
+
+.file-requirements h3 {
+    color: #334155;
+    font-size: 16px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.file-requirements ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.file-requirements li {
+    color: #64748b;
+    padding: 4px 0;
+    padding-left: 20px;
+    position: relative;
+}
+
+.file-requirements li::before {
+    content: "✓";
+    color: #4a90e2;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+/* Actions Section */
+.actions-section {
+    margin-top: 24px;
+    text-align: center;
+}
+
+.clear-button {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.clear-button:hover:not(:disabled) {
+    background: #c82333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(220, 53, 69, 0.3);
+}
+
+.clear-button:disabled {
+    background: #6c757d;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Progress Section */
+.progress-section {
+    margin-bottom: 48px;
+}
+
+.progress-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e6e9ef;
+}
+
+.progress-card h2 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+.progress-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.progress-item:last-child {
+    border-bottom: none;
+}
+
+.progress-filename {
+    flex: 1;
+    font-weight: 500;
+    color: #334155;
+}
+
+.progress-status {
+    margin-left: 16px;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.progress-status.processing {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.progress-status.completed {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.progress-status.error {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.progress-bar {
+    width: 200px;
+    height: 6px;
+    background: #e5e7eb;
+    border-radius: 3px;
+    margin-left: 16px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #4a90e2, #357abd);
+    border-radius: 3px;
+    transition: width 0.3s ease;
+}
+
+/* Status Section */
+.status-section {
+    margin-bottom: 48px;
+}
+
+.status-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e6e9ef;
+}
+
+.status-card h2 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+
+.status-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.status-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.status-icon {
+    font-size: 24px;
+    width: 48px;
+    height: 48px;
+    background: linear-gradient(135deg, #4a90e2 0%, #357abd 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.status-content {
+    flex: 1;
+}
+
+.status-number {
+    font-size: 20px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 4px;
+}
+
+.status-label {
+    font-size: 12px;
+    color: #64748b;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.refresh-button {
+    background: #f1f5f9;
+    color: #4a90e2;
+    border: 1px solid #e2e8f0;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.refresh-button:hover {
+    background: #e2e8f0;
+}
+
+/* Recent Files Section */
+.recent-files-section {
+    margin-bottom: 48px;
+}
+
+.recent-files-card {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e6e9ef;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.section-header h2 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin: 0;
+    font-weight: 600;
+}
+
+.clear-button {
+    background: #ef4444;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.clear-button:hover {
+    background: #dc2626;
+}
+
+.files-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px;
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+}
+
+.file-icon {
+    font-size: 20px;
+}
+
+.file-details h4 {
+    margin: 0 0 4px 0;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.file-meta {
+    font-size: 12px;
+    color: #64748b;
+}
+
+.file-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.action-button {
+    background: none;
+    border: 1px solid #e2e8f0;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.action-button:hover {
+    background: #f1f5f9;
+}
+
+.action-button.delete {
+    color: #ef4444;
+    border-color: #fecaca;
+}
+
+.action-button.delete:hover {
+    background: #fee2e2;
+}
+
+/* Loading and Empty States */
+.loading, .no-files, .error {
+    text-align: center;
+    padding: 48px 20px;
+    color: #64748b;
+    font-size: 16px;
+}
+
+.no-files {
+    background: #f8fafc;
+    border-radius: 8px;
+    border: 2px dashed #cbd5e1;
+}
+
+.error {
+    color: #ef4444;
+    background: #fef2f2;
+    border: 2px dashed #fecaca;
+    border-radius: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .rag-container {
+        padding: 20px 16px;
+    }
+    
+    .page-title {
+        font-size: 2rem;
+    }
+    
+    .upload-card, .progress-card, .status-card, .recent-files-card {
+        padding: 20px;
+    }
+    
+    .status-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    
+    .section-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    
+    .file-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+    
+    .file-actions {
+        width: 100%;
+        justify-content: flex-end;
+    }
+}

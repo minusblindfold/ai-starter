@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="EN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG - Knowledge Base Upload</title>
+    <link rel="stylesheet" th:href="@{/css/navigation.css}">
+    <link rel="stylesheet" th:href="@{/css/chat.css}">
+    <link rel="stylesheet" th:href="@{/css/rag.css}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-brand">
+                <h2>AI Assistant</h2>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Chat</a>
+                <a href="/history" class="nav-link">History</a>
+                <a href="/rag" class="nav-link active">RAG</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="rag-container">
+        <!-- Header Section -->
+        <div class="rag-header">
+            <h1 class="page-title">Knowledge Base Upload</h1>
+            <p class="page-subtitle">Upload text files to enhance the AI's knowledge base. Files will be processed and stored in the vector database for retrieval-augmented generation.</p>
+        </div>
+
+        <!-- Upload Section -->
+        <div class="upload-section">
+            <div class="upload-card">
+                <div class="upload-icon">📄</div>
+                <h2>Upload Text Files</h2>
+                <p>Select one or more .txt files to add to the knowledge base. Files will be automatically chunked into 200-character segments for optimal retrieval.</p>
+                
+                <div class="upload-area" id="uploadArea">
+                    <div class="upload-content">
+                        <div class="upload-symbol">⬆️</div>
+                        <p>Drag & drop your .txt files here</p>
+                        <span>or</span>
+                        <button class="browse-button" id="browseButton">Browse Files</button>
+                        <input type="file" id="fileInput" multiple accept=".txt" style="display: none;">
+                    </div>
+                </div>
+
+                <div class="file-requirements">
+                    <h3>Requirements:</h3>
+                    <ul>
+                        <li>Only .txt files are supported</li>
+                        <li>Maximum file size: 10MB</li>
+                        <li>Files will be chunked into 200-character segments</li>
+                        <li>Filename will be stored as metadata</li>
+                    </ul>
+                </div>
+
+                <div class="actions-section">
+                    <button class="clear-button" id="clearButton">Clear Knowledge Base</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Upload Progress Section -->
+        <div class="progress-section" id="progressSection" style="display: none;">
+            <div class="progress-card">
+                <h2>Processing Files</h2>
+                <div class="progress-list" id="progressList">
+                    <!-- Progress items will be added dynamically -->
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script th:src="@{/js/rag.js}"></script>
+</body>
+</html>
