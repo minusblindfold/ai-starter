@@ -28,6 +28,11 @@ public class ChatController {
         return NavigationConstants.CHAT_VIEW;
     }
 
+    @GetMapping("/history")
+    public String historyPage() {
+        return NavigationConstants.HISTORY_VIEW;
+    }
+
     @PostMapping("/chat/send")
     @ResponseBody
     public String sendMessage(@RequestParam String message, HttpSession session) {

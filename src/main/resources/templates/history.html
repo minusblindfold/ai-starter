@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="EN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat History - Azure AI Assistant</title>
+    <link rel="stylesheet" th:href="@{/css/navigation.css}">
+    <link rel="stylesheet" th:href="@{/css/chat.css}">
+    <link rel="stylesheet" th:href="@{/css/history.css}">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-brand">
+                <h2>AI Assistant</h2>
+            </div>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Chat</a>
+                <a href="/history" class="nav-link active">History</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="history-container">
+        <!-- Statistics Section -->
+        <div class="stats-section">
+            <h1 class="page-title">Chat History & Statistics</h1>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">💬</div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="totalChats">-</div>
+                        <div class="stat-label">Total Conversations</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">⚡</div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="avgResponseTime">-</div>
+                        <div class="stat-label">Avg Response Time</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="successRate">-</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">🔤</div>
+                    <div class="stat-content">
+                        <div class="stat-number" id="totalTokens">-</div>
+                        <div class="stat-label">Tokens Used</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Chat History Section -->
+        <div class="history-section">
+            <div class="section-header">
+                <h2>Recent Conversations</h2>
+                <div class="time-filters">
+                    <button class="filter-btn active" data-period="7">Last 7 Days</button>
+                    <button class="filter-btn" data-period="30">Last 30 Days</button>
+                    <button class="filter-btn" data-period="90">Last 90 Days</button>
+                </div>
+            </div>
+            
+            <div class="history-list" id="historyList">
+                <div class="loading">Loading chat history...</div>
+            </div>
+        </div>
+    </div>
+
+    <script th:src="@{/js/history.js}"></script>
+</body>
+</html>

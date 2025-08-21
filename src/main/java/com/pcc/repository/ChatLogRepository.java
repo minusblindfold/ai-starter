@@ -13,9 +13,6 @@ public interface ChatLogRepository extends JpaRepository<ChatLog, Long> {
     
     List<ChatLog> findBySessionIdOrderByRequestTimestampDesc(String sessionId);
     
-    
-    List<ChatLog> findByRequestTimestampBetween(LocalDateTime start, LocalDateTime end);
-    
     @Query("SELECT AVG(c.processingTimeMs) FROM ChatLog c WHERE c.requestTimestamp BETWEEN ?1 AND ?2")
     Double findAverageProcessingTime(LocalDateTime start, LocalDateTime end);
     

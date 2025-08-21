@@ -41,7 +41,7 @@ public class ChatMetricsController {
         stats.put(MetricsConstants.SUCCESS_COUNT_KEY, chatLogService.getSuccessCount(start, end));
         stats.put(MetricsConstants.FAILURE_COUNT_KEY, chatLogService.getFailureCount(start, end));
         
-        Long total = (Long) stats.get(MetricsConstants.SUCCESS_COUNT_KEY) + (Long) stats.get(MetricsConstants.FAILURE_COUNT_KEY);
+        long total = (Long) stats.get(MetricsConstants.SUCCESS_COUNT_KEY) + (Long) stats.get(MetricsConstants.FAILURE_COUNT_KEY);
         stats.put(MetricsConstants.TOTAL_REQUESTS_KEY, total);
         
         if (total > 0) {
