@@ -36,7 +36,8 @@ public class AzureChatService {
                 PromptConstants.CHAT_SYSTEM_PROMPT, 
                 sessionId
             );
-            
+
+
             ChatResponse chatResponse = chatClient.prompt()
                 .system(PromptConstants.CHAT_SYSTEM_PROMPT)
                 .user(userMessage)

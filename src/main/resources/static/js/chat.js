@@ -9,8 +9,31 @@ document.addEventListener('DOMContentLoaded', function() {
     const messageInput = document.getElementById('messageInput');
     const sendButton = document.getElementById('sendButton');
     const typingIndicator = document.getElementById('typingIndicator');
+    const chatIndicator = document.getElementById('chatIndicator');
     
     let chatOpen = false;
+    
+    // Show chat indicator after page loads
+    setTimeout(() => {
+        if (chatIndicator && !chatOpen) {
+            chatIndicator.style.opacity = '1';
+            // Also highlight the chat button
+            if (chatButton) {
+                chatButton.classList.add('highlight');
+            }
+        }
+    }, 2000);
+    
+    // Hide indicator after 10 seconds if chat not opened
+    setTimeout(() => {
+        if (chatIndicator && !chatOpen) {
+            chatIndicator.classList.add('hidden');
+            // Remove highlight from chat button
+            if (chatButton) {
+                chatButton.classList.remove('highlight');
+            }
+        }
+    }, 12000);
 
     // Toggle chat
     function toggleChat() {
@@ -19,6 +42,14 @@ document.addEventListener('DOMContentLoaded', function() {
         
         if (chatOpen) {
             messageInput.focus();
+            // Hide the chat indicator when chat is opened
+            if (chatIndicator) {
+                chatIndicator.classList.add('hidden');
+            }
+            // Remove highlight from chat button
+            if (chatButton) {
+                chatButton.classList.remove('highlight');
+            }
         }
     }
 

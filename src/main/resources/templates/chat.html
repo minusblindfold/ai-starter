@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Azure AI Chat</title>
+    <title>AI Starter - Chat</title>
     <link rel="stylesheet" th:href="@{/css/navigation.css}">
     <link rel="stylesheet" th:href="@{/css/chat.css}">
 </head>
@@ -12,7 +12,8 @@
     <nav class="navbar">
         <div class="nav-content">
             <div class="nav-brand">
-                <h2>AI Assistant</h2>
+                <img th:src="@{/images/logo.svg}" alt="AI Starter Logo" class="nav-brand-logo">
+                <h2>AI Starter</h2>
             </div>
             <div class="nav-links">
                 <a href="/" class="nav-link active">Chat</a>
@@ -25,12 +26,59 @@
     <!-- Page Content -->
     <div class="page-content">
         <div class="page-header">
-            <h1 class="page-title">Azure AI Assistant</h1>
-            <p class="page-subtitle">Experience intelligent conversations with our AI-powered assistant. Get help with calculations, questions, and more through our interactive chat interface.</p>
+            <h1 class="page-title">AI Starter Project</h1>
+            <p class="page-subtitle">A comprehensive Spring Boot application demonstrating AI-powered chat capabilities with Azure OpenAI, vector database integration for RAG, and modern web interface.</p>
         </div>
         
-        <div style="text-align: center; padding: 60px 20px;">
-            <p style="color: #64748b; font-size: 1.1rem;">Click the chat button in the bottom right corner to start a conversation!</p>
+        <!-- Features Section -->
+        <div class="features-section">
+            <h2>🚀 Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">💬</div>
+                    <h3>AI-Powered Chat</h3>
+                    <p>Modern chat interface with Azure OpenAI integration and real-time conversations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🧠</div>
+                    <h3>RAG Implementation</h3>
+                    <p>Upload text documents and query them using vector similarity search</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔧</div>
+                    <h3>Tool Integration</h3>
+                    <p>Calculator tools demonstrating function calling capabilities</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Analytics & History</h3>
+                    <p>Track conversations and view usage statistics with detailed metrics</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="cta-section">
+            <div class="cta-content">
+                <h2>Ready to Get Started?</h2>
+                <p>Click the chat button in the bottom right corner to start a conversation with the AI assistant!</p>
+                <div class="cta-buttons">
+                    <a href="/rag" class="cta-button secondary">Upload Documents</a>
+                    <a href="/history" class="cta-button secondary">View Analytics</a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Chat Indicator Arrow -->
+        <div class="chat-indicator" id="chatIndicator">
+            <div class="chat-indicator-content">
+                <span class="chat-indicator-text">Start chatting!</span>
+                <div class="chat-indicator-arrow">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                        <path d="M7.33 24l-2.83-2.829 9.339-9.175-9.339-9.167 2.83-2.829 12.17 11.996z"/>
+                    </svg>
+                </div>
+            </div>
         </div>
     </div>
 
